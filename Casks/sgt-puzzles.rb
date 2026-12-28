@@ -1,6 +1,6 @@
 cask "sgt-puzzles" do
-  version "0.20261228.10"
-  sha256 "94ddb85c9b26767cab851b3fa130fc6e59320ad6a9934414e386a77ba755427e"
+  version "0.20261228.12"
+  sha256 "8efe2a0f6fc1b30f078aabf623a7e8450c371f0066b5cd1ff3d6bded092bbb6f"
 
   url "https://github.com/nickvigilante/puzzles/releases/download/v#{version}/Puzzles-#{version}.dmg"
   name "Simon Tatham's Puzzle Collection"
